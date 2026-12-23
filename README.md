@@ -1,7 +1,7 @@
 # OLA-Ride-Analytics
 SQL AND Power BI project analyzing OLA ride bookings ,revenue, booking status,vehicle type,and payment methods.
 # Ola Ride Analytics
-![Dahboard](dashboard.png.png)
+![Dashboard](dashboard.png.png)
 SQL and Power BI project analyzing Ola ride bookings.
 
 ## Tools Used
